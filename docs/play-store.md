@@ -55,9 +55,9 @@ Everything the Play Console asks for, ready to paste. English only for now.
 | --- | --- | --- |
 | App icon | 512 × 512 PNG | [icon-512.png](play-store/icon-512.png) |
 | Feature graphic | 1024 × 500 PNG | [feature-1024x500.png](play-store/feature-1024x500.png) |
-| Phone screenshots | 2–8, long side at most twice the short side | [screenshots/](play-store/screenshots/): seven 1110 × 2220 PNGs from the demo (no real home data), in upload order: home, status tiles, a tile explained, an action's details, a room's devices, pause alerts, About |
+| Phone screenshots | 2–8, exactly 9:16 (Play Console refuses other ratios) | [screenshots/](play-store/screenshots/): seven 1080 × 1920 PNGs from the demo (no real home data), in upload order: home, status tiles, a tile explained, an action's details, a room's devices, pause alerts, About |
 
-Both graphics are drawn by `scripts/make_store_graphics.py` from the hub's icon code. Take screenshots with the release build in demo mode (`adb exec-out screencap -p > shot.png`), then cut off the status and gesture bars so no notification icons show, and keep the long side at most twice the short side.
+Both graphics are drawn by `scripts/make_store_graphics.py` from the hub's icon code. Take screenshots with the release build in demo mode (`adb exec-out screencap -p > shot.png`), then cut off the status and gesture bars so no notification icons show, and bring them to exactly 9:16 (1080 × 1920) by cutting empty space at the bottom, or by scaling down and widening the margins where the content reaches the bottom.
 
 ## Data safety
 
