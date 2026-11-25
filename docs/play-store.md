@@ -17,7 +17,7 @@ Everything the Play Console asks for, ready to paste. English only for now.
 
 ### Short description (80 characters at most)
 
-> Run your SynBee home actions from your phone: private, local, no cloud.
+> Remote control for SynBee, the private Zigbee hub on your Synology NAS.
 
 ### Full description (4000 characters at most)
 
