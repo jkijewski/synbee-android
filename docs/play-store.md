@@ -55,9 +55,9 @@ Everything the Play Console asks for, ready to paste. English only for now.
 | --- | --- | --- |
 | App icon | 512 × 512 PNG | [icon-512.png](play-store/icon-512.png) |
 | Feature graphic | 1024 × 500 PNG | [feature-1024x500.png](play-store/feature-1024x500.png) |
-| Phone screenshots | 2–8, 9:16, at least 1080 px on the short side | From the demo (no real home data): the Living room tab, a tile's details sheet, the Bedroom room page, the pairing screen, About |
+| Phone screenshots | 2–8, long side at most twice the short side | [screenshots/](play-store/screenshots/): seven 1110 × 2220 PNGs from the demo (no real home data), in upload order: home, status tiles, a tile explained, an action's details, a room's devices, pause alerts, About |
 
-Both graphics are drawn by `scripts/make_store_graphics.py` from the hub's icon code. Take screenshots with the release build in demo mode: `adb exec-out screencap -p > shot.png`.
+Both graphics are drawn by `scripts/make_store_graphics.py` from the hub's icon code. Take screenshots with the release build in demo mode (`adb exec-out screencap -p > shot.png`), then cut off the status and gesture bars so no notification icons show, and keep the long side at most twice the short side.
 
 ## Data safety
 
