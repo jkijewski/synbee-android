@@ -143,7 +143,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 // At home or away: the home addresses first on Wi-Fi, the outside one first elsewhere.
                 val client = HubStore.pairingClient(store.order(addresses, outside), pin)
                 val ping = client.ping()
-                if (ping.api < APP_API_VERSION) return@launch fail("This hub (SynBee ${ping.version}) is too old for this app. Update SynBee first.")
+                if (ping.api < APP_API_VERSION) return@launch fail("This hub${ping.version?.let { " (SynBee $it)" } ?: ""} is too old for this app. Update SynBee first.")
                 val paired = client.pair(code, phoneName)
                 store.save(addresses, outside, pin, paired)
                 if (typedOutside) store.setManualOutside(outside.first())

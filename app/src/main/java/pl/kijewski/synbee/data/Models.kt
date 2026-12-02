@@ -13,7 +13,8 @@ import kotlinx.serialization.Serializable
     val outsideAllowed: Boolean = false,
     val hubAllowsOutside: Boolean = false,
 )
-@Serializable data class Ping(val hub: String, val api: Int, val version: String)
+/** The hub check before pairing. Hubs leave SynBee's version out (it is in /me); older ones still send it. */
+@Serializable data class Ping(val hub: String, val api: Int, val version: String? = null)
 @Serializable data class Paired(val token: String, val member: String, val phone: String)
 /** An action on the home screen; `state` is active, partly or inactive (null when unknown), `status` the tile's line. */
 @Serializable data class HubAction(
