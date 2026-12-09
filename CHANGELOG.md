@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 (9 December 2026)
+
+- Pairing works again with SynBee 1.2.1 and newer. These hubs no longer say their SynBee version before pairing, and the app stopped at that check with an error. A phone that is already paired isn't affected.
+
 ## 1.1.1 (25 November 2026)
 
 - The status bar's clock and icons are readable again in light mode on Android 15 and newer: the app now draws edge to edge, with system bar icons following the system's light or dark theme.
